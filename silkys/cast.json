@@ -49,6 +49,26 @@
 			"vrcName": "ギンスズメ",
 			"castName": "ギンスズメ",
 			"role": "cast"
+		},
+		{
+			"vrcName": "ななふし",
+			"castName": "ななふし",
+			"role": "cast"
+		},
+		{
+			"vrcName": "yuuuuuka",
+			"castName": "yuuuuuka",
+			"role": "cast"
+		},
+		{
+			"vrcName": "橘つかさ",
+			"castName": "つかさ",
+			"role": "cast"
+		},
+		{
+			"vrcName": "カサネﾁｬﾝ",
+			"castName": "カサネ",
+			"role": "cast"
 		}
 	]
 }
