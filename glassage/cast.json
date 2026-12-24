@@ -156,7 +156,7 @@
 		{
 			"vrcName": "shin06v",
 			"castName": "しのぶ",
-			"type": "会話メインたまに撫で",
+			"type": "会話メイン・撫で・ハグ",
 			"profile": "しのぶです。\n初めてのキャストで緊張してます😿\n一緒におはなししてくれる？",
 			"panelId": 18,
 			"role": "cast",
@@ -192,8 +192,8 @@
 		{
 			"vrcName": "sino____",
 			"castName": "sino",
-			"type": "接客タイプ",
-			"profile": "プロフィール",
+			"type": "会話.近距離.イチャイチャ.撫で",
+			"profile": "健全清楚、超善良な邪神のsinoで～す\nたまーに刺激的なことしてサキュバスって言われてるかも？\n実際にどうかは体験して確かめてみて、ね？",
 			"panelId": 23,
 			"role": "private",
 			"option": "AB"
